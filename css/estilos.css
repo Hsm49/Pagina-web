@@ -1,0 +1,72 @@
+body{
+    background-image: url(../Mic/background.gif);
+    background-attachment: fixed;
+	
+    }
+
+#titulo h2
+{ 
+  font: normal 200% 'century gothic', arial, sans-serif;
+  border-bottom: 0;
+  text-transform: none;
+  margin: 0;
+  color: white;
+}
+
+#titulo img
+{
+    max-width:100%;width:auto;height:auto;
+}
+
+#sonic
+{
+    max-width: 100%;width:auto;height:auto;
+    padding: 0 24px 30px 50px;
+}
+
+#contenido {
+    width: 900px;
+    overflow: hidden;
+    margin: 0 auto 0 auto;
+    padding: 0 20px 20px 30px;
+    background-color:rgb(255, 255, 255);
+    opacity:0.6;
+}
+
+#lista nav{
+    width: 140px;
+    overflow: hidden;
+    margin: 0 auto 0 auto;
+    padding: 0 20px 20px 15px;
+    background-color:rgb(255, 255, 255);
+    opacity:0.6;
+}
+
+#contenido2 {
+    width: 900px;
+    overflow: hidden;
+    margin: 0 auto 0 auto;
+    padding: 0 20px 20px 30px;
+    background-color:rgb(255, 255, 255);
+    opacity: 0.9;
+}
+
+#contenido2 h2{
+    color: rgb(0, 60, 255);
+}
+
+.galeria img {
+    box-shadow: 0 8px 10px -4px rgba(0, 0, 0, .6);
+    border-radius: 15px;
+
+}
+
+.form{
+    font-family: Verdana;
+    text-align: center;
+    background-color: royalblue;
+    font-size: 15px;
+    height: 60px;
+
+}
+
